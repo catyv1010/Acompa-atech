@@ -136,21 +136,23 @@ section{width:100%;height:100vh;position:relative;overflow:hidden;scroll-snap-al
 .ticker span{font-family:'Space Grotesk';font-size:.72rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#fff;margin:0 32px}
 
 /* ═══════════════════════════════
-   SLIDE 3 — ¿SE HA SENTIDO ASÍ?
+   SLIDE 3 — TRES VERDADES
 ═══════════════════════════════ */
 #s3{background:linear-gradient(160deg,#f0f4ff 0%,var(--bg) 100%)}
 #s3 .s3-inner{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 80px;z-index:10}
 #s3 .s3-pre{font-family:'Space Grotesk';font-size:.82rem;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
-#s3 .s3-h{font-family:'Playfair Display';font-size:clamp(2.4rem,4vw,4.2rem);font-weight:900;text-align:center;margin-bottom:30px;color:var(--navy)}
+#s3 .s3-h{font-family:'Playfair Display';font-size:clamp(2.4rem,4vw,4.2rem);font-weight:900;text-align:center;margin-bottom:14px;color:var(--navy);line-height:1.1}
 #s3 .s3-h span{color:var(--red);font-style:italic}
-.qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1180px;width:100%}
-.qcard{background:var(--white);border-radius:18px;padding:28px 24px;box-shadow:var(--shadow);position:relative;border-top:4px solid transparent;transition:transform .3s}
-.qcard:hover{transform:translateY(-5px)}
+#s3 .s3-sub{font-family:'Playfair Display';font-style:italic;font-size:clamp(1.1rem,1.6vw,1.4rem);color:var(--navy2);text-align:center;max-width:820px;margin:0 auto 36px;line-height:1.55}
+.qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1180px;width:100%}
+.qcard{background:var(--white);border-radius:22px;padding:42px 32px;box-shadow:var(--shadow-lg);position:relative;border-top:5px solid transparent;transition:transform .3s;min-height:340px;display:flex;flex-direction:column}
+.qcard:hover{transform:translateY(-8px)}
 .qcard.red-q{border-top-color:var(--red)}
 .qcard.blue-q{border-top-color:var(--blue)}
-.qcard::before{content:'\201C';position:absolute;top:-4px;left:14px;font-family:'Playfair Display';font-size:4.5rem;line-height:1;color:rgba(13,30,53,.07)}
+.qcard::before{content:'\201C';position:absolute;top:-8px;left:18px;font-family:'Playfair Display';font-size:6rem;line-height:1;color:rgba(13,30,53,.06)}
+.qcard .qc-tag{display:inline-block;font-family:'Space Grotesk';font-size:.68rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;padding:5px 14px;border-radius:30px;margin-bottom:18px;align-self:flex-start;position:relative;z-index:1}
 .qcard .qt{font-family:'Playfair Display';font-style:italic;font-size:1.15rem;color:var(--navy2);line-height:1.65;margin-bottom:12px;position:relative;z-index:1}
-.qcard .qa{font-family:'Space Grotesk';font-size:.75rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--dim)}
+.qcard .qa{font-family:'Space Grotesk';font-size:.75rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--dim);margin-top:auto;padding-top:14px;border-top:1px dashed rgba(13,30,53,.1)}
 
 /* ═══════════════════════════════
    SLIDE 4 — EL COSTO
@@ -285,23 +287,39 @@ section{width:100%;height:100vh;position:relative;overflow:hidden;scroll-snap-al
 .plan.featured .pf .pfk{color:var(--teal)}
 #s9 .s9-note{margin-top:24px;font-style:italic;font-size:1.05rem;color:var(--navy2);max-width:800px;font-family:'Playfair Display'}
 
+/* ── PROMESA DE VALOR ── */
+.promesa-box{background:linear-gradient(135deg,var(--teal),#048f6e);border-radius:20px;padding:18px 36px;margin:0 auto 20px;max-width:900px;text-align:center;box-shadow:0 8px 40px rgba(6,182,138,.25);position:relative;overflow:hidden}
+.promesa-box::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.12),transparent);pointer-events:none}
+.promesa-box .pb-label{font-family:'Space Grotesk';font-size:.7rem;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:6px}
+.promesa-box .pb-text{font-family:'Playfair Display';font-size:clamp(1.3rem,2.2vw,1.85rem);font-style:italic;font-weight:700;color:#fff;line-height:1.4}
+
 /* ═══════════════════════════════
    SLIDE 10 — CIERRE
 ═══════════════════════════════ */
 #s10{background:linear-gradient(145deg,#e8faf5 0%,#eef4fc 60%,#fff 100%)}
-#s10 .s10-inner{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 80px;z-index:10}
-#s10 .s10-q{font-family:'Playfair Display';font-size:clamp(2rem,3.2vw,3.5rem);font-weight:900;line-height:1.18;max-width:950px;margin:0 auto 22px;color:var(--navy)}
+#s10 .s10-inner{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 80px;z-index:10}
+#s10 .s10-q{font-family:'Playfair Display';font-size:clamp(1.7rem,2.8vw,3rem);font-weight:900;line-height:1.18;max-width:950px;margin:0 auto 16px;color:var(--navy)}
 #s10 .s10-q em{color:var(--red);font-style:italic}
 #s10 .s10-q span{color:var(--teal)}
-#s10 .s10-answer{font-size:1.18rem;color:var(--navy2);font-weight:500;max-width:760px;line-height:1.85;margin:0 auto 36px}
+#s10 .s10-answer{font-size:1.08rem;color:var(--navy2);font-weight:500;max-width:760px;line-height:1.8;margin:0 auto 22px}
 #s10 .s10-answer strong{color:var(--navy)}
-#s10 .gracias{font-family:'Bebas Neue';font-size:clamp(5rem,11vw,11rem);letter-spacing:8px;line-height:1;color:var(--teal);margin-bottom:12px;animation:grAnim 1.5s cubic-bezier(.34,1.56,.64,1) forwards;opacity:0}
+#s10 .cta-box{background:var(--teal);border-radius:18px;padding:18px 40px;margin-bottom:16px;display:inline-flex;align-items:center;gap:14px;box-shadow:0 8px 32px rgba(6,182,138,.3);animation:badgePulse 2.5s ease-in-out infinite}
+#s10 .cta-box .cta-main{font-family:'Space Grotesk';font-size:1.2rem;font-weight:700;color:#fff;letter-spacing:1px}
+#s10 .cta-box .cta-sub{font-family:'Space Grotesk';font-size:.8rem;color:rgba(255,255,255,.8)}
+/* ── PROMESA HERO (slide 10) ── */
+#s10 .promesa-hero{width:100%;max-width:1050px;background:linear-gradient(135deg,#e8faf5 0%,#eaf6ff 100%);border:2.5px solid var(--teal);border-radius:24px;padding:22px 44px;margin:0 auto 18px;text-align:center;position:relative;overflow:hidden;box-shadow:0 6px 32px rgba(6,182,138,.15)}
+#s10 .promesa-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(6,182,138,.06),transparent);pointer-events:none}
+#s10 .promesa-hero .ph-label{font-family:'Space Grotesk';font-size:.68rem;font-weight:700;letter-spacing:5px;text-transform:uppercase;color:var(--teal);margin-bottom:8px;opacity:.85}
+#s10 .promesa-hero .ph-text{font-family:'Playfair Display';font-style:italic;font-weight:900;font-size:clamp(1.7rem,3.2vw,2.8rem);line-height:1.25;color:var(--navy);animation:promesaGlow 3.5s ease-in-out infinite}
+@keyframes promesaGlow{0%,100%{color:var(--navy)}50%{color:var(--teal)}}
+
+#s10 .gracias{font-family:'Bebas Neue';font-size:clamp(3rem,7vw,7rem);letter-spacing:8px;line-height:1;color:var(--teal);margin-bottom:6px;animation:grAnim 1.5s cubic-bezier(.34,1.56,.64,1) forwards;opacity:0}
 @keyframes grAnim{0%{opacity:0;transform:scale(.6) translateY(30px)}100%{opacity:1;transform:scale(1) translateY(0)}}
 #s10 .brand-sub{font-family:'Space Grotesk';font-size:.88rem;letter-spacing:5px;text-transform:uppercase;color:var(--dim)}
-#s10 .contact-row{display:flex;gap:12px;justify-content:center;margin-top:22px;flex-wrap:wrap}
+#s10 .contact-row{display:flex;gap:12px;justify-content:center;margin-top:12px;flex-wrap:wrap}
 .cpill-light{background:var(--white);border:1.5px solid rgba(13,30,53,.1);border-radius:60px;padding:10px 22px;font-family:'Space Grotesk';font-size:.82rem;color:var(--dim);box-shadow:var(--shadow);transition:all .3s}
 .cpill-light:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-3px)}
-#s10 .team-names{margin-top:20px;font-family:'Space Grotesk';font-size:1.2rem;color:var(--dim);letter-spacing:1px;line-height:2}
+#s10 .team-names{margin-top:12px;font-family:'Space Grotesk';font-size:.95rem;color:var(--dim);letter-spacing:1px;line-height:2}
 </style>
 </head>
 <body>
@@ -438,38 +456,27 @@ section{width:100%;height:100vh;position:relative;overflow:hidden;scroll-snap-al
   <div class="sticker bounce" style="font-size:3rem;bottom:18%;right:1%;animation-delay:-1.3s;opacity:.7">🌐</div>
 
   <div class="s3-inner">
-    <p class="s3-pre fu">Radiografía Digital · Senior Tech 2024 · ClaroVTR + Criteria Research · 1,024 adultos mayores encuestados</p>
-    <h2 class="s3-h fu d2">Lo que dicen los <span>datos reales</span></h2>
+    <p class="s3-pre fu">🇨🇷 Fuentes oficiales · UCR · CONAPAM · INEC · 2023—2025</p>
+    <h2 class="s3-h fu d2">Tres verdades sobre Costa Rica<br>que <span>nadie puede ignorar</span></h2>
+    <p class="s3-sub fu d2">La soledad es real. El peligro crece. Y hay medio millón de personas esperando el acompañamiento correcto.</p>
     <div class="qgrid">
-      <div class="qcard blue-q fu d1" style="border-top-color:var(--blue)">
-        <div style="font-family:'Bebas Neue';font-size:4.5rem;color:var(--blue);line-height:1;margin-bottom:6px">70%</div>
-        <div class="qt" style="font-style:normal;font-size:1.05rem;font-family:'Inter';font-weight:700;color:var(--navy)">Sin internet perdería contacto con sus seres queridos</div>
-        <div class="qa">Radiografía Digital 2024 — La Tercera</div>
+      <div class="qcard fu d3" style="border-top-color:var(--gold)">
+        <div class="qc-tag" style="background:var(--gold-bg);color:var(--gold)">💔 La Soledad</div>
+        <div style="font-family:'Bebas Neue';font-size:6rem;color:var(--gold);line-height:1;margin-bottom:10px">18.6%</div>
+        <div class="qt" style="font-style:normal;font-size:1.1rem;font-family:'Inter';font-weight:700;color:var(--navy);line-height:1.5">De los adultos mayores en CR <strong>vive solo.</strong> Para ellos, un celular bien usado significa ver a sus nietos cada día.</div>
+        <div class="qa">UCR · Observatorio del Envejecimiento 2023</div>
       </div>
-      <div class="qcard red-q fu d2" style="border-top-color:var(--red)">
-        <div style="font-family:'Bebas Neue';font-size:4.5rem;color:var(--red);line-height:1;margin-bottom:6px">66%</div>
-        <div class="qt" style="font-style:normal;font-size:1.05rem;font-family:'Inter';font-weight:700;color:var(--navy)">Ha sentido presión por adaptarse a las nuevas tecnologías</div>
-        <div class="qa">Radiografía Digital 2024 — La Tercera</div>
+      <div class="qcard red-q fu d4" style="border-top-color:var(--red)">
+        <div class="qc-tag" style="background:var(--red-bg);color:var(--red)">🚨 La Urgencia</div>
+        <div style="font-family:'Bebas Neue';font-size:6rem;color:var(--red);line-height:1;margin-bottom:10px">+25%</div>
+        <div class="qt" style="font-style:normal;font-size:1.1rem;font-family:'Inter';font-weight:700;color:var(--navy);line-height:1.5"><strong>Aumento en fraudes digitales</strong> contra adultos mayores en 2025. Cada día que pasa sin protección, hay una víctima más.</div>
+        <div class="qa">CONAPAM · 1,057 casos en 8 meses vs 846 en todo 2024</div>
       </div>
-      <div class="qcard fu d3" style="border-top-color:var(--teal)">
-        <div style="font-family:'Bebas Neue';font-size:4.5rem;color:var(--teal);line-height:1;margin-bottom:6px">82%</div>
-        <div class="qt" style="font-style:normal;font-size:1.05rem;font-family:'Inter';font-weight:700;color:var(--navy)">Quiere adquirir más habilidades digitales en su vida diaria</div>
-        <div class="qa">Radiografía Digital 2024 — La Tercera</div>
-      </div>
-      <div class="qcard fu d4" style="border-top-color:var(--gold)">
-        <div style="font-family:'Bebas Neue';font-size:4.5rem;color:var(--gold);line-height:1;margin-bottom:6px">49%</div>
-        <div class="qt" style="font-style:normal;font-size:1.05rem;font-family:'Inter';font-weight:700;color:var(--navy)">Pasa más de 4 horas al día en internet — ya son usuarios activos</div>
-        <div class="qa">Radiografía Digital 2024 — La Tercera</div>
-      </div>
-      <div class="qcard red-q fu d5" style="border-top-color:var(--red)">
-        <div style="font-family:'Bebas Neue';font-size:4.5rem;color:var(--red);line-height:1;margin-bottom:6px">57%</div>
-        <div class="qt" style="font-style:normal;font-size:1.05rem;font-family:'Inter';font-weight:700;color:var(--navy)">Preocupado por su privacidad y seguridad en internet</div>
-        <div class="qa">Radiografía Digital 2024 — La Tercera</div>
-      </div>
-      <div class="qcard blue-q fu d6" style="border-top-color:var(--blue)">
-        <div style="font-family:'Bebas Neue';font-size:4.5rem;color:var(--blue);line-height:1;margin-bottom:6px">92%</div>
-        <div class="qt" style="font-style:normal;font-size:1.05rem;font-family:'Inter';font-weight:700;color:var(--navy)">Considera internet una herramienta clave en su vida cotidiana</div>
-        <div class="qa">Radiografía Digital 2024 — La Tercera</div>
+      <div class="qcard blue-q fu d5" style="border-top-color:var(--blue)">
+        <div class="qc-tag" style="background:var(--blue-bg);color:var(--blue)">🎯 La Oportunidad</div>
+        <div style="font-family:'Bebas Neue';font-size:6rem;color:var(--blue);line-height:1;margin-bottom:10px">576K</div>
+        <div class="qt" style="font-style:normal;font-size:1.1rem;font-family:'Inter';font-weight:700;color:var(--navy);line-height:1.5"><strong>Adultos mayores en Costa Rica.</strong> Medio millón de personas que merecen independencia digital — y nadie aún los acompaña.</div>
+        <div class="qa">INEC 2024 · Población de 65 años y más</div>
       </div>
     </div>
   </div>
@@ -551,16 +558,16 @@ section{width:100%;height:100vh;position:relative;overflow:hidden;scroll-snap-al
       <div class="s5-card gold-c">
         <span class="sc-icon">💚</span>
         <div class="sc-title">WhatsApp & Familia</div>
-        <div class="sc-body">El <strong>70% de adultos mayores</strong> dice que sin internet perdería contacto con seres queridos. (Radiografía Digital 2024)</div>
+        <div class="sc-body">El <strong>73.9% de adultos mayores en CR</strong> usa WhatsApp a diario. Es su principal vínculo con hijos y nietos. (INEC · ENAHO 2023)</div>
       </div>
       <div class="s5-card red-c">
         <span class="sc-icon">🧠</span>
         <div class="sc-title">Salud Mental</div>
-        <div class="sc-body">Estudios en Nature (2025): usar tecnología <strong>reduce riesgo de deterioro cognitivo</strong> y depresión en adultos mayores.</div>
+        <div class="sc-body"><em>Nature Human Behaviour</em> (2025): tecnología digital asociada a un <strong>58% menor riesgo de deterioro cognitivo</strong> en adultos mayores.</div>
       </div>
     </div>
     <div class="s5-insight fu d4">
-      En Costa Rica hay <strong>576,017 adultos mayores</strong> (INEC 2024). El <strong>86% ya usa internet</strong> — pero el <strong>82% quiere aprender más</strong> (Radiografía Digital 2024). Usted no está solo en esto. Solo le falta el acompañamiento correcto.
+      En Costa Rica hay <strong>576,017 adultos mayores</strong> (INEC 2024). El <strong>86% ya usa internet</strong> (AGECO), pero solo el <strong>21.3% hace banca móvil sin ayuda</strong> (INEC). El resto depende de alguien. Usted no está solo en esto. Solo le falta el acompañamiento correcto.
     </div>
   </div>
   <div class="scrollhint"><div class="sh-txt">Continuar</div><div class="sh-line"></div></div>
@@ -618,8 +625,11 @@ section{width:100%;height:100vh;position:relative;overflow:hidden;scroll-snap-al
 
   <div class="s7-inner">
     <p class="s7-pre fu">¿Qué es AcompañaTech?</p>
-    <div class="s7-brand fu d2">Acompaña<span class="brand-dot">Tech</span></div>
-    <p class="s7-tagline fu d3">Somos un servicio de <strong>acompañamiento digital</strong> diseñado especialmente para adultos mayores en Costa Rica.</p>
+    <div class="s7-brand fu d2" style="margin-bottom:14px">Acompaña<span class="brand-dot">Tech</span></div>
+    <div class="promesa-box fu d3">
+      <div class="pb-label">Nuestra promesa de valor</div>
+      <div class="pb-text">Venza el miedo a la tecnología y vuelva a sentirse independiente.</div>
+    </div>
     <div class="s7-cols fu d4">
       <div class="s7-col blue-col">
         <div class="col-head">📚 Temas que cubrimos</div>
@@ -642,8 +652,8 @@ section{width:100%;height:100vh;position:relative;overflow:hidden;scroll-snap-al
       <div class="s7-col gold-col">
         <div class="col-head">📊 En números</div>
         <div class="s7-num"><div class="sn-v" style="color:var(--teal)">3×</div><div class="sn-l">mejor retención con aprendizaje adaptativo</div></div>
-        <div class="s7-num"><div class="sn-v" style="color:var(--blue)">82%</div><div class="sn-l">adultos mayores quiere aprender más tecnología</div></div>
-        <div class="s7-num"><div class="sn-v" style="color:var(--red)">↓</div><div class="sn-l">Reduce riesgo de demencia y depresión (Nature, 2025)</div></div>
+        <div class="s7-num"><div class="sn-v" style="color:var(--blue)">576K</div><div class="sn-l">adultos mayores en Costa Rica (INEC 2024) — el mercado está aquí</div></div>
+        <div class="s7-num"><div class="sn-v" style="color:var(--red)">58%</div><div class="sn-l">menos riesgo de deterioro cognitivo · Nature Human Behaviour, 2025</div></div>
       </div>
     </div>
   </div>
@@ -741,7 +751,7 @@ section{width:100%;height:100vh;position:relative;overflow:hidden;scroll-snap-al
         <div class="pf"><span class="pfk" style="color:var(--gold)">✓</span> Integración con sus sistemas</div>
       </div>
     </div>
-    <p class="s9-note fu d5">"El 80% de los entrevistados pagaría si ven resultados reales. Nosotros garantizamos resultados."</p>
+    <p class="s9-note fu d5">"86% de los adultos mayores en CR ya usa internet (AGECO), pero solo 21.3% hace banca móvil sin ayuda (INEC). 576,017 personas esperan el acompañamiento correcto. Nosotros somos ese acompañamiento."</p>
   </div>
   <div class="scrollhint"><div class="sh-txt">Continuar</div><div class="sh-line"></div></div>
 </section>
@@ -756,18 +766,28 @@ section{width:100%;height:100vh;position:relative;overflow:hidden;scroll-snap-al
   <div class="s10-inner">
     <h2 class="s10-q fu">
       ¿Va a esperar a que <em>le pase a usted</em>?<br>
-      ¿O va a actuar hoy y <span>recuperar su tranquilidad?</span>
+      ¿O va a actuar hoy y <span>recuperar su independencia?</span>
     </h2>
     <p class="s10-answer fu d2">
-      Usted merece sacar su cita de la CCSS solo, desde su celular, a las 10pm.<br>
+      Merece sacar su cita de la CCSS solo, desde su celular.<br>
       Merece hacer una transferencia sin pedirle ayuda a nadie.<br>
-      Merece hablar con sus nietos por videollamada cuando quiera.<br>
-      <strong>Merece la independencia que la tecnología puede devolverle.</strong>
+      Merece hablar con sus nietos cuando quiera. <strong>Nosotros hacemos eso posible.</strong>
     </p>
+    <div class="promesa-hero fu d3">
+      <div class="ph-label">Nuestra promesa de valor</div>
+      <div class="ph-text">Venza el miedo a la tecnología<br>y vuelva a sentirse independiente.</div>
+    </div>
+    <div class="cta-box fu d4">
+      <div>
+        <div class="cta-main">🎁 Primera sesión de diagnóstico: GRATIS</div>
+        <div class="cta-sub">Sin compromisos · Sin letra pequeña · Solo resultados</div>
+      </div>
+    </div>
     <div class="gracias" id="gracias">GRACIAS</div>
-    <div class="brand-sub fu d4">AcompañaTech · Tecnología con corazón</div>
+    <div class="brand-sub fu d5">AcompañaTech · Tecnología con corazón</div>
     <div class="contact-row fu d5">
       <span class="cpill-light">✉ acompanatech@gmail.com</span>
+      <span class="cpill-light">📱 WhatsApp disponible 24/7</span>
     </div>
     <div class="team-names fu d5">
       Alemán Barahona Isaac &nbsp;·&nbsp; Mata Elizondo Anthony &nbsp;·&nbsp; Sibaja Torres Pamela<br>
@@ -792,6 +812,7 @@ const counter=document.getElementById('slideCounter');
 const bar=document.getElementById('progressBar');
 const scroller=document.getElementById('scroller');
 let cur=0;
+let confettiLoop=null;
 
 function pad(n){return String(n).padStart(2,'0')}
 
@@ -800,6 +821,8 @@ function onSlide(n){
   dots.forEach((d,i)=>d.classList.toggle('active',i===n));
   counter.textContent=pad(n+1)+' / '+pad(slides.length);
   bar.style.width=((n+1)/slides.length*100)+'%';
+  /* stop confetti loop when leaving last slide */
+  if(n!==9&&confettiLoop){clearInterval(confettiLoop);confettiLoop=null;}
 
   /* trigger CSS animations */
   slides[n].querySelectorAll('.fu,.fl,.fr,.fz').forEach(el=>el.classList.add('vis'));
@@ -831,8 +854,13 @@ function onSlide(n){
   if(n===9){
     /* trigger gracias after a brief delay */
     setTimeout(()=>{document.getElementById('gracias').style.animation='grAnim .9s cubic-bezier(.34,1.56,.64,1) forwards'},300);
-    /* confetti burst */
+    /* confetti burst inicial */
     confetti();
+    setTimeout(confetti,800);
+    /* confetti loop continuo cada 2.8 segundos */
+    if(!confettiLoop){
+      confettiLoop=setInterval(()=>{if(cur===9)confetti();},2800);
+    }
   }
 }
 
@@ -864,8 +892,8 @@ function heroParallax(e){
 
 /* ── CONFETTI ── */
 function confetti(){
-  const colors=['#06b68a','#1d78c4','#f0a500','#e63946','#48cae4'];
-  for(let i=0;i<60;i++){
+  const colors=['#06b68a','#1d78c4','#f0a500','#e63946','#48cae4','#fff','#a8eddf'];
+  for(let i=0;i<45;i++){
     const p=document.createElement('div');
     p.style.cssText=`position:fixed;width:${6+Math.random()*8}px;height:${6+Math.random()*8}px;
       background:${colors[Math.floor(Math.random()*colors.length)]};
